@@ -1,0 +1,230 @@
+.position-board-page {
+  min-height: 100vh;
+  background: #f4f5fb;
+  padding: 40px 0 48px;
+}
+
+.position-board-loading {
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.position-board-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.position-board-back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 999px;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #dbe3f0;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  text-decoration: none;
+}
+
+.position-board-back-button:hover,
+.position-board-back-button:focus {
+  color: #0f172a;
+  background: #eef4ff;
+  border-color: #bfd4ff;
+}
+
+.position-board-overline {
+  margin: 4px 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.position-board-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.position-board-subtitle {
+  margin: 8px 0 0;
+  color: #475569;
+}
+
+.position-board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.position-step-column {
+  min-height: 420px;
+  background: #ffffff;
+  border: 1px solid #dbe3f0;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.position-step-column--active {
+  border-color: #3b82f6;
+  box-shadow: 0 22px 48px rgba(59, 130, 246, 0.18);
+  transform: translateY(-2px);
+}
+
+.position-step-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.position-step-order {
+  margin: 0 0 4px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.position-step-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.position-step-count {
+  min-width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.position-step-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.position-step-empty {
+  min-height: 124px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+.candidate-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  border: 1px solid #dbe3f0;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  cursor: grab;
+}
+
+.candidate-card--dragged {
+  opacity: 0.6;
+}
+
+.candidate-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.candidate-card-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.candidate-card-status {
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.candidate-score {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.candidate-score-value {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.candidate-score-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.candidate-score-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #d7dee8;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.18);
+}
+
+.candidate-score-dot--filled {
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
+}
+
+@media (max-width: 767px) {
+  .position-board-page {
+    padding: 24px 0 32px;
+  }
+
+  .position-board-header {
+    margin-bottom: 20px;
+  }
+
+  .position-board-title {
+    font-size: 26px;
+  }
+
+  .position-board-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .position-step-column {
+    min-height: auto;
+  }
+}
